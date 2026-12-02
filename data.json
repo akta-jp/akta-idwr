@@ -1,6 +1,6 @@
 {
  "demo": false,
- "generated_at": "2026-11-24T21:38:33+00:00",
+ "generated_at": "2026-12-02T09:38:27+00:00",
  "source": {
   "name": "国立健康危機管理研究機構（JIHS）感染症発生動向調査 週報（IDWR）速報データ",
   "url": "https://id-info.jihs.go.jp/surveillance/idwr/index.html",
@@ -14686,6 +14686,54 @@
      },
      "tokyo": {
       "week": 1,
+      "cum": 119
+     }
+    }
+   }
+  },
+  {
+   "year": 2026,
+   "week": 47,
+   "start": "2026-11-16",
+   "end": "2026-11-22",
+   "metrics": {
+    "hiv": {
+     "national": {
+      "week": 13,
+      "cum": 863
+     },
+     "tokyo": {
+      "week": 5,
+      "cum": 248
+     }
+    },
+    "syphilis": {
+     "national": {
+      "week": 151,
+      "cum": 10213
+     },
+     "tokyo": {
+      "week": 31,
+      "cum": 2390
+     }
+    },
+    "hepatitis_a": {
+     "national": {
+      "week": 11,
+      "cum": 392
+     },
+     "tokyo": {
+      "week": 5,
+      "cum": 174
+     }
+    },
+    "mpox": {
+     "national": {
+      "week": 0,
+      "cum": 162
+     },
+     "tokyo": {
+      "week": 0,
       "cum": 119
      }
     }
